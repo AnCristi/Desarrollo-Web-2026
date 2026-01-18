@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Primera Pagina Web</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100% );
+            color: white;
+            min-height: 100vh;
+        }
+
+        h1 {
+            font-size: 3em;
+        }
+        p {
+            font-size: 1.5em;
+        }
+        .fecha {
+            margin-top: 20px;
+            font-size: 1.2em;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <h1>¡Hola, Mundo!</h1>
+    <p>Esta es mi primera página web creada desde cero.</p>
+    <p>Mi nombre es Ana Cristina</p>
+    <p>¡Hoy comienzo mi viaje como desarrollador web!</p>
+    
+    <div class="fecha">
+        <script>
+            const fechaActual = new Date();
+            const opciones = { year: 'numeric', month: 'long', day: 'numeric' };
+            document.write(`Fecha de hoy: ${fechaActual.toLocaleDateString('es-ES', opciones)}`);
+        </script>
+    </div>
+    
+</body>
+</html>
